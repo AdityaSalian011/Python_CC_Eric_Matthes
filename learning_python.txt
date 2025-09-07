@@ -1,0 +1,5 @@
+In Python you can type integers as 1_00_000. We can understand big numbers easily.
+In Python you can ask for user input. This user input is always a string.
+In Python you can convert datatypes of objects i.e. string -> int (if valid).
+In Python you can create your own Classes/ functions and import them as a module.
+In Python you can import preinstalled module's classes as well. These are also referred as library.
